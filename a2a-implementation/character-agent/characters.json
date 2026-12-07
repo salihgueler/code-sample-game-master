@@ -27,6 +27,34 @@
         }
       ],
       "created_at": "2026-04-10T05:15:15.145Z"
+    },
+    "2": {
+      "character_id": "7b1327f4-71d7-4136-9122-70271da07958",
+      "name": "Salih",
+      "character_class": "Bard",
+      "race": "Halfling",
+      "gender": "Male",
+      "level": 1,
+      "experience": 0,
+      "stats": {
+        "strength": 14,
+        "dexterity": 15,
+        "constitution": 12,
+        "intelligence": 13,
+        "wisdom": 11,
+        "charisma": 17
+      },
+      "inventory": [
+        {
+          "item_name": "Starting Equipment Pack",
+          "quantity": 1
+        },
+        {
+          "item_name": "Gold Pieces",
+          "quantity": 100
+        }
+      ],
+      "created_at": "2026-10-07T09:41:30.012Z"
     }
   }
 }
